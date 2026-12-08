@@ -1,0 +1,113 @@
+{
+  "rows": 100000,
+  "churn_rate_pct": 20.17,
+  "imbalance_ratio": 3.96,
+  "churn_rate_by_category": {
+    "region": {
+      "Metro": 19.7,
+      "Tier 2": 20.01,
+      "Tier 1": 20.44,
+      "Tier 3": 21.13
+    },
+    "employment_type": {
+      "Business": 17.46,
+      "Self-Employed": 19.16,
+      "Salaried": 20.15,
+      "Freelancer": 21.3,
+      "Student": 23.93
+    },
+    "app_plan": {
+      "Plus": 16.27,
+      "Premium": 16.67,
+      "Basic": 23.26
+    },
+    "risk_segment": {
+      "Low": 19.54,
+      "Medium": 19.57,
+      "High": 23.7
+    },
+    "has_savings_goal": {
+      "1": 13.68,
+      "0": 24.8
+    },
+    "auto_save_enabled": {
+      "1": 12.94,
+      "0": 24.5
+    }
+  },
+  "churn_rate_by_bucket": {
+    "days_since_last_login": {
+      "0-3": 6.4,
+      "4-7": 14.07,
+      "8-14": 23.5,
+      "15-30": 37.65,
+      "31-60": 58.94
+    },
+    "monthly_transactions": {
+      "0-3": 45.93,
+      "4-6": 33.44,
+      "7-10": 20.46,
+      "11-15": 10.71,
+      "16-25": 4.16,
+      "26+": 0.43
+    },
+    "account_tenure_months": {
+      "0-6": 25.04,
+      "7-12": 24.41,
+      "13-24": 22.25,
+      "25-48": 19.3,
+      "49+": 14.12
+    }
+  },
+  "target_correlations": {
+    "days_since_last_login": 0.38,
+    "monthly_transactions": -0.287,
+    "monthly_spend_inr": -0.202,
+    "average_balance_inr": -0.143,
+    "auto_save_enabled": -0.139,
+    "has_savings_goal": -0.137,
+    "failed_payments_6m": 0.129,
+    "support_tickets_6m": 0.104,
+    "account_tenure_months": -0.089,
+    "annual_income_inr": -0.05,
+    "age": -0.0
+  },
+  "churned_vs_retained_means": {
+    "age": {
+      "retained": 36.18,
+      "churned": 36.17
+    },
+    "annual_income_inr": {
+      "retained": 790508.3,
+      "churned": 730226.01
+    },
+    "account_tenure_months": {
+      "retained": 31.71,
+      "churned": 27.15
+    },
+    "monthly_transactions": {
+      "retained": 11.0,
+      "churned": 6.88
+    },
+    "monthly_spend_inr": {
+      "retained": 18392.53,
+      "churned": 11559.18
+    },
+    "average_balance_inr": {
+      "retained": 121632.79,
+      "churned": 82676.84
+    },
+    "failed_payments_6m": {
+      "retained": 0.56,
+      "churned": 0.81
+    },
+    "support_tickets_6m": {
+      "retained": 0.58,
+      "churned": 0.79
+    },
+    "days_since_last_login": {
+      "retained": 7.86,
+      "churned": 18.11
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "raw_rows": 100500,
+  "raw_columns": 17,
+  "exact_duplicate_rows": 500,
+  "duplicate_customer_ids_after_exact": 0,
+  "invalid_values_set_to_null": {
+    "age": 60,
+    "annual_income_inr": 0,
+    "account_tenure_months": 0,
+    "monthly_transactions": 0,
+    "monthly_spend_inr": 60,
+    "average_balance_inr": 0,
+    "failed_payments_6m": 0,
+    "support_tickets_6m": 0,
+    "days_since_last_login": 40,
+    "has_savings_goal": 0,
+    "auto_save_enabled": 0,
+    "churn_90d": 0
+  },
+  "rows_dropped_missing_target": 0,
+  "missing_before_imputation": {
+    "age": 2050,
+    "annual_income_inr": 3038,
+    "monthly_spend_inr": 1614,
+    "average_balance_inr": 1999,
+    "days_since_last_login": 40,
+    "region": 1054,
+    "employment_type": 2025
+  },
+  "imputation_values": {
+    "age": 36.0,
+    "annual_income_inr": 683900.0,
+    "account_tenure_months": 26.0,
+    "monthly_transactions": 9.0,
+    "monthly_spend_inr": 12981.0,
+    "average_balance_inr": 76908.0,
+    "failed_payments_6m": 0.0,
+    "support_tickets_6m": 0.0,
+    "days_since_last_login": 6.0,
+    "has_savings_goal": 0,
+    "auto_save_enabled": 0,
+    "region": "Metro",
+    "employment_type": "Salaried",
+    "app_plan": "Basic",
+    "risk_segment": "Low"
+  },
+  "imputation_method": "median (numeric), mode (categorical / binary)",
+  "outliers": {
+    "age": {
+      "flagged_1.5xIQR": 479,
+      "pct_flagged": 0.48,
+      "capped": 0,
+      "cap_lower": 18.0,
+      "cap_upper": 85.0
+    },
+    "annual_income_inr": {
+      "flagged_1.5xIQR": 4392,
+      "pct_flagged": 4.39,
+      "capped": 996,
+      "cap_lower": 1.0,
+      "cap_upper": 2606600.0
+    },
+    "account_tenure_months": {
+      "flagged_1.5xIQR": 3172,
+      "pct_flagged": 3.17,
+      "capped": 342,
+      "cap_lower": -59.0,
+      "cap_upper": 116.0
+    },
+    "monthly_transactions": {
+      "flagged_1.5xIQR": 3137,
+      "pct_flagged": 3.14,
+      "capped": 357,
+      "cap_lower": -15.0,
+      "cap_upper": 34.0
+    },
+    "monthly_spend_inr": {
+      "flagged_1.5xIQR": 5318,
+      "pct_flagged": 5.32,
+      "capped": 1280,
+      "cap_lower": -37453.0,
+      "cap_upper": 67295.0
+    },
+    "average_balance_inr": {
+      "flagged_1.5xIQR": 7603,
+      "pct_flagged": 7.6,
+      "capped": 3049,
+      "cap_lower": -283156.75,
+      "cap_upper": 468645.0
+    },
+    "failed_payments_6m": {
+      "flagged_1.5xIQR": 2701,
+      "pct_flagged": 2.7,
+      "capped": 68,
+      "cap_lower": -3.0,
+      "cap_upper": 4.0
+    },
+    "support_tickets_6m": {
+      "flagged_1.5xIQR": 2655,
+      "pct_flagged": 2.65,
+      "capped": 59,
+      "cap_lower": -3.0,
+      "cap_upper": 4.0
+    },
+    "days_since_last_login": {
+      "flagged_1.5xIQR": 7343,
+      "pct_flagged": 7.34,
+      "capped": 2593,
+      "cap_lower": -31.0,
+      "cap_upper": 46.0
+    }
+  },
+  "outlier_policy": "Outliers detected with the 1.5xIQR rule; only extreme values beyond 3xIQR are winsorised so legitimately high-value customers keep their signal.",
+  "clean_rows": 100000,
+  "churn_rate_pct": 20.17,
+  "rows_removed_total": 500
+}
