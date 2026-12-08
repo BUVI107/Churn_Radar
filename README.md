@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Churn Radar
 ### FinTech Savings Account Dormancy & Customer Churn Prediction Using Machine Learning
 
@@ -106,3 +107,7 @@ The current metadata selects Logistic Regression based on validation PR-AUC. The
 - Threshold economics are illustrative and depend on business assumptions.
 - This is a project/demo application, not a production banking system. It does not include production authentication, authorisation, audit controls, monitoring, or regulatory review.
 - Do not upload real customer financial or personally identifiable data to an unsecured demo deployment.
+=======
+# Churn_Radar
+An ML-powered FinTech customer churn prediction system that identifies savings account customers at risk of becoming inactive within 90 days. Features data analytics, predictive modeling, customer risk segmentation, interactive Streamlit dashboards, and actionable retention insights.
+>>>>>>> c5cb77a4e0ed54035be9034f8c35504aef26dfe1
